@@ -4215,6 +4215,7 @@ static int fec_reset_phy(struct platform_device *pdev)
 	else
 		usleep_range(phy_post_delay * 1000,
 			     phy_post_delay * 1000 + 1000);
+	msleep(200);
 
 	return 0;
 }
